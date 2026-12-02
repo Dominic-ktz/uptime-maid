@@ -1,15 +1,8 @@
 {
-  "lastUpdated": "2026-12-01T10:55:46.571Z",
+  "lastUpdated": "2026-12-02T08:26:37.437Z",
   "services": {
     "main-website": {
       "checks": [
-        {"timestamp":"2026-09-02T11:22:51.284Z","status":"online","responseTime":677,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T15:09:39.351Z","status":"online","responseTime":488,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T18:40:02.502Z","status":"online","responseTime":603,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T21:17:08.638Z","status":"online","responseTime":503,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T23:21:27.115Z","status":"online","responseTime":360,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-03T01:12:56.663Z","status":"online","responseTime":410,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-03T05:49:20.304Z","status":"online","responseTime":537,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T10:08:33.055Z","status":"online","responseTime":459,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T14:31:34.245Z","status":"online","responseTime":697,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T17:59:42.260Z","status":"online","responseTime":552,"details":{"statusCode":200}},
@@ -474,18 +467,12 @@
         {"timestamp":"2026-11-30T00:37:57.134Z","status":"online","responseTime":456,"details":{"statusCode":200}},
         {"timestamp":"2026-11-30T08:58:37.640Z","status":"online","responseTime":508,"details":{"statusCode":200}},
         {"timestamp":"2026-11-30T22:12:51.282Z","status":"offline","responseTime":69,"details":{"error":"fetch failed (ENOTFOUND)"}},
-        {"timestamp":"2026-12-01T10:55:46.571Z","status":"offline","responseTime":4,"details":{"error":"fetch failed (ENOTFOUND)"}}
+        {"timestamp":"2026-12-01T10:55:46.571Z","status":"offline","responseTime":4,"details":{"error":"fetch failed (ENOTFOUND)"}},
+        {"timestamp":"2026-12-02T08:26:37.437Z","status":"offline","responseTime":129,"details":{"error":"fetch failed (ENOTFOUND)"}}
       ]
     },
     "random-gif-api": {
       "checks": [
-        {"timestamp":"2026-09-02T11:22:51.284Z","status":"online","responseTime":517,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T15:09:39.351Z","status":"online","responseTime":407,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T18:40:02.502Z","status":"online","responseTime":575,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T21:17:08.638Z","status":"online","responseTime":442,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-02T23:21:27.115Z","status":"online","responseTime":366,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-03T01:12:56.663Z","status":"online","responseTime":288,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-03T05:49:20.304Z","status":"online","responseTime":478,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T10:08:33.055Z","status":"online","responseTime":398,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T14:31:34.245Z","status":"online","responseTime":417,"details":{"statusCode":200}},
         {"timestamp":"2026-09-03T17:59:42.260Z","status":"online","responseTime":625,"details":{"statusCode":200}},
@@ -950,7 +937,8 @@
         {"timestamp":"2026-11-30T00:37:57.134Z","status":"online","responseTime":452,"details":{"statusCode":200}},
         {"timestamp":"2026-11-30T08:58:37.640Z","status":"online","responseTime":494,"details":{"statusCode":200}},
         {"timestamp":"2026-11-30T22:12:51.282Z","status":"online","responseTime":607,"details":{"statusCode":200}},
-        {"timestamp":"2026-12-01T10:55:46.571Z","status":"online","responseTime":606,"details":{"statusCode":200}}
+        {"timestamp":"2026-12-01T10:55:46.571Z","status":"online","responseTime":606,"details":{"statusCode":200}},
+        {"timestamp":"2026-12-02T08:26:37.437Z","status":"online","responseTime":515,"details":{"statusCode":200}}
       ]
     }
   },
