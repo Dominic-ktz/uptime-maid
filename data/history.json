@@ -1,10 +1,8 @@
 {
-  "lastUpdated": "2026-12-29T13:13:36.411Z",
+  "lastUpdated": "2026-12-29T20:47:50.176Z",
   "services": {
     "main-website": {
       "checks": [
-        {"timestamp":"2026-09-30T13:56:20.806Z","status":"online","responseTime":536,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-30T18:49:26.758Z","status":"online","responseTime":496,"details":{"statusCode":200}},
         {"timestamp":"2026-09-30T22:39:34.584Z","status":"online","responseTime":562,"details":{"statusCode":200}},
         {"timestamp":"2026-10-01T01:33:53.764Z","status":"online","responseTime":630,"details":{"statusCode":200}},
         {"timestamp":"2026-10-01T07:43:54.091Z","status":"online","responseTime":661,"details":{"statusCode":200}},
@@ -371,13 +369,12 @@
         {"timestamp":"2026-12-28T13:53:45.524Z","status":"offline","responseTime":164,"details":{"error":"fetch failed (ENOTFOUND)"}},
         {"timestamp":"2026-12-28T23:34:49.877Z","status":"offline","responseTime":69,"details":{"error":"fetch failed (ENOTFOUND)"}},
         {"timestamp":"2026-12-29T04:54:09.610Z","status":"offline","responseTime":109,"details":{"error":"fetch failed (ENOTFOUND)"}},
-        {"timestamp":"2026-12-29T13:13:36.411Z","status":"offline","responseTime":127,"details":{"error":"fetch failed (ENOTFOUND)"}}
+        {"timestamp":"2026-12-29T13:13:36.411Z","status":"offline","responseTime":127,"details":{"error":"fetch failed (ENOTFOUND)"}},
+        {"timestamp":"2026-12-29T20:47:50.176Z","status":"offline","responseTime":145,"details":{"error":"fetch failed (ENOTFOUND)"}}
       ]
     },
     "random-gif-api": {
       "checks": [
-        {"timestamp":"2026-09-30T13:56:20.806Z","status":"online","responseTime":419,"details":{"statusCode":200}},
-        {"timestamp":"2026-09-30T18:49:26.758Z","status":"online","responseTime":407,"details":{"statusCode":200}},
         {"timestamp":"2026-09-30T22:39:34.584Z","status":"online","responseTime":483,"details":{"statusCode":200}},
         {"timestamp":"2026-10-01T01:33:53.764Z","status":"online","responseTime":625,"details":{"statusCode":200}},
         {"timestamp":"2026-10-01T07:43:54.091Z","status":"online","responseTime":615,"details":{"statusCode":200}},
@@ -744,7 +741,8 @@
         {"timestamp":"2026-12-28T13:53:45.524Z","status":"online","responseTime":676,"details":{"statusCode":200}},
         {"timestamp":"2026-12-28T23:34:49.877Z","status":"online","responseTime":541,"details":{"statusCode":200}},
         {"timestamp":"2026-12-29T04:54:09.610Z","status":"online","responseTime":417,"details":{"statusCode":200}},
-        {"timestamp":"2026-12-29T13:13:36.411Z","status":"online","responseTime":584,"details":{"statusCode":200}}
+        {"timestamp":"2026-12-29T13:13:36.411Z","status":"online","responseTime":584,"details":{"statusCode":200}},
+        {"timestamp":"2026-12-29T20:47:50.176Z","status":"online","responseTime":674,"details":{"statusCode":200}}
       ]
     }
   },
